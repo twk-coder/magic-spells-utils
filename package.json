@@ -1,0 +1,50 @@
+{
+  "name": "magic-spells-utils",
+  "version": "2.0.0",
+  "description": "🧙‍♂️ 一个充满魔法的JavaScript工具库！让你的代码变得有趣和神奇 ✨",
+  "main": "index.js",
+  "scripts": {
+    "test": "node test.js",
+    "demo": "node demo.js",
+    "prepublish": "npm test"
+  },
+  "keywords": [
+    "magic",
+    "spells",
+    "fun",
+    "emoji",
+    "fantasy",
+    "wizard",
+    "unicorn",
+    "dragon",
+    "potion",
+    "rainbow",
+    "mystical",
+    "enchanted",
+    "entertainment",
+    "creative",
+    "utilities"
+  ],
+  "author": "BK300",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/yourusername/magic-spells-utils.git"
+  },
+  "bugs": {
+    "url": "https://github.com/yourusername/magic-spells-utils/issues"
+  },
+  "homepage": "https://github.com/yourusername/magic-spells-utils#readme",
+  "engines": {
+    "node": ">=8.0.0"
+  },
+  "files": [
+    "index.js",
+    "README.md",
+    "demo.js"
+  ],
+  "preferGlobal": false,
+  "bin": {
+    "magic": "./index.js"
+  }
+}
